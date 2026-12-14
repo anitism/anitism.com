@@ -66,7 +66,7 @@ header {
 }
 
 nav {
-  background-color: #F1F1F1;
+  background-color: #0038A8;
   background-size: 17%;
   text-align: center;
   display: flex;
@@ -83,20 +83,14 @@ nav {
 }
 
 nav a {
-  color: #000000;
+  color: #FFFFFF;
   padding: 14px 20px;
   text-align: center;
   text-transform: uppercase;
-@media screen and (min-width: 800px) {
-    color: #FFFFFF;
-  }
 }
 
 nav .active, ::marker {
-  color: #CE1126;
-@media screen and (min-width: 800px) {
   color: #FCD116;
-  }
 }
 
 @media screen and (min-width: 800px) {
