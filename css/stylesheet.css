@@ -86,12 +86,11 @@ nav {
 }
 
 nav a {
-  color: #F1F1F1;
   padding: 14px 20px;
   text-align: center;
   text-transform: uppercase;
 @media screen and (min-width: 800px) {
-    color: #FFFFFF;
+    color: #F1F1F1;
   }
 }
 
