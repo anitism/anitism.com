@@ -96,10 +96,9 @@ nav a {
 }
 
 nav .active, ::marker {
-  color: #FCD116;
-  text-shadow: 5px 5px 10px #000000;
+  color: #CE1126;
 @media screen and (min-width: 800px) {
-    text-shadow: none;
+  color: #FCD116;
   }
 }
 
