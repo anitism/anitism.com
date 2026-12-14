@@ -148,9 +148,6 @@ main p, main i, main span, aside p {
 
 aside h1, aside a, aside a:hover {
   color: #CE1126;
-@media screen and (min-width: 800px) {
-    color: #0038A8;
-  }
 }
 
 footer {
