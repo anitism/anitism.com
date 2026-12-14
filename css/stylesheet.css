@@ -10,7 +10,7 @@
 }
 
 html, body {
-  background-color: #000000;
+  background-color: #F1F1F1;
   height: 100%;
   font-family: 'Roboto', sans-serif;
   font-size: clamp(1em, 17px + 0.24vw, 1.125em);
@@ -58,7 +58,7 @@ img {
 }
 
 header {
-  background-color: #000000;
+  background-color: #F1F1F1;
   flex: 100%;
   width: auto;
   height: auto;
@@ -69,7 +69,7 @@ header {
 }
 
 nav {
-  background-color: #000000;
+  background-color: #F1F1F1;
   background-size: 17%;
   color: #FFFFFF;
   text-align: center;
@@ -110,7 +110,7 @@ main {
 }
 
 main {
-  background-color: #000000;
+  background-color: #F1F1F1;
 @media screen and (min-width: 800px) {
     background-color: #FFFFFF;
   }
@@ -123,7 +123,7 @@ aside {
 }
 
 aside {
-  background-color: #000000;
+  background-color: #F1F1F1;
 @media screen and (min-width: 800px) {
     background-color: #F1F1F1;
   }
@@ -138,10 +138,7 @@ main .mountkanlaon p, main .mountmadyaas p {
 }
 
 main p, main i, main span, aside p {
-  color: #FFFFFF;
-@media screen and (min-width: 800px) {
-    color: #000000;
-  }
+  color: #000000;
 }
 
 aside h1, aside a, aside a:hover {
