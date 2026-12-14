@@ -58,14 +58,11 @@ img {
 }
 
 header {
-  background-color: #F1F1F1;
+  background-color: #0038A8;
   flex: 100%;
   width: auto;
   height: auto;
   margin: 0 auto;
-@media screen and (min-width: 800px) {
-    background-color: #0038A8;
-  }
 }
 
 nav {
