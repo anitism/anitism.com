@@ -121,7 +121,7 @@ aside h1, aside a, aside a:hover {
 }
 
 footer {
-  background-color: #0038A8;
+  background: linear-gradient(0deg, #222, #333 80%) no-repeat;
   position: fixed;
   width: 100%;
   left: 0px;
@@ -132,13 +132,6 @@ footer {
   margin-bottom: 0px;
   padding-top: 10px;
   padding-bottom: 10px;
-@media screen and (min-width: 800px) {
-    background: linear-gradient(0deg, #222, #333 80%) no-repeat;
-  }
-}
-
-footer a, footer a:hover {
-  color: #FFFFFF;
 }
 
 @media screen and (max-width: 800px) {
