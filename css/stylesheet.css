@@ -104,13 +104,6 @@ main {
   margin-bottom: 13%;
 }
 
-main {
-  background-color: #F1F1F1;
-@media screen and (min-width: 800px) {
-    background-color: #FFFFFF;
-  }
-}
-
 aside {
   flex: 30%;
   padding: 20px;
@@ -119,9 +112,6 @@ aside {
 
 aside {
   background-color: #F1F1F1;
-@media screen and (min-width: 800px) {
-    background-color: #F1F1F1;
-  }
 }
 
 main h1, main h2 {
