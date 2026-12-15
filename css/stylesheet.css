@@ -134,6 +134,10 @@ footer {
   padding-bottom: 10px;
 }
 
+footer a, footer a:hover {
+  color: #FFFFFF;
+}
+
 @media screen and (max-width: 800px) {
   .container, nav {   
     flex-direction: column;
