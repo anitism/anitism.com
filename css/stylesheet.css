@@ -96,19 +96,17 @@ nav .active, ::marker {
 }
 
 main {
+  background-color: #FFFFFF;
   flex: 70%;
   padding: 20px;
   margin-bottom: 13%;
 }
 
 aside {
+  background-color: #F1F1F1;
   flex: 30%;
   padding: 20px;
   text-align: center;
-}
-
-aside {
-  background-color: #F1F1F1;
 }
 
 main h1, main h2 {
