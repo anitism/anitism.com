@@ -116,10 +116,6 @@ main .mountkanlaon p, main .mountmadyaas p {
   text-align: center;
 }
 
-main p, main i, main span, aside p {
-  color: #000000;
-}
-
 aside h1, aside a, aside a:hover {
   color: #0038A8;
 }
