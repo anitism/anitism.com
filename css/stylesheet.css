@@ -10,14 +10,11 @@
 }
 
 html, body {
-  background-color: #F1F1F1;
+  background-color: #FFFFFF;
   height: 100%;
   font-family: 'Roboto', sans-serif;
   font-size: clamp(1em, 17px + 0.24vw, 1.125em);
   margin: 0;
-@media screen and (min-width: 800px) {
-    background-color: #FFFFFF;
-  }
 }
 
 h1, h2 {
